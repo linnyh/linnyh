@@ -10,12 +10,6 @@
 - 💼 Back-end developer.
 
 
-### 🛠 Tech Stack
-
-- 💻 Java | C++ | Python  
-- 🛢  MySQL | Redis | Elasticsearch
-- 🔧 Visual Studio code | IDEA | Git
-
 <br/>
 <img src="/github-metrics.svg" alt="Metrics" width="100%" />
 
